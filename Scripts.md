@@ -1,0 +1,1 @@
+This is the scripts section, where you can find a detailed breakdown of how the scripts of Iron Sky can be used.
