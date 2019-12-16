@@ -1,3 +1,7 @@
+The **PlayerAnimation** script controls the current sprite of the player. An **Animation Profile** appears in the inspector of this script and allows multiple **Animation Elements** to be set up.
+
+An Animation Element contains a number of sprites for that particular animation. Animation Elements also have a **FollowupState** variable , which dictates which Animation Element will be switched to after the end of the current Animation Element. If the FollowupState variable is set to **looping** then the Animation Element will simply reset to the beginning of the animation.
+
 ```using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
